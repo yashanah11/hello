@@ -45,12 +45,12 @@ sudo cat /var/lib/jenkins/secrets/initialAdminPassword
 # Q1: JENKINS PIPELINE - BUILD AND TEST (5 MARKS)
 # ==================================================
 
-# Create GitHub repository: GLA-Saksham-Portal
+# Create GitHub repository: GLA-tech solutation
 
 # Create index.html and Jenkinsfile in GitHub
 
 # Jenkins Dashboard > New Item > Pipeline
-# Enter name: GLA-Saksham-Portal
+# Enter name: GLA-tech solutation
 # Definition: Pipeline script from SCM
 # SCM: Git
 # Repository URL: Your GitHub repository URL
@@ -108,7 +108,7 @@ docker images
 # Q3: DOCKER CONTAINER MANAGEMENT (10 MARKS)
 # ==================================================
 
-docker run -d --name gla-portal-container -p 8080:80 gla-saksham-portal
+docker run -d --name gla-portal-container -p 8080:80 gla-tech-solutation
 
 docker ps
 
@@ -217,7 +217,7 @@ minikube image ls
 
 # Create Kubernetes deployment
 
-cd ~/GLA-Saksham-Portal
+cd ~/GLA-tech soluatation
 
 nano deployment.yaml
 
